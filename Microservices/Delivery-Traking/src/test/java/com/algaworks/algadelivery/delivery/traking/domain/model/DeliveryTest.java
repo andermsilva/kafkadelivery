@@ -22,7 +22,7 @@ class DeliveryTest {
         delivery.place ();
 
         assertEquals ( DeliveryStatus.WAITING_FOR_COURIER , delivery.getStatus () );
-        assertNotNull ( delivery.getPlaceadAt () );
+        assertNotNull ( delivery.getPlacedAt () );
     }
 
     @Test
@@ -38,7 +38,7 @@ class DeliveryTest {
         } );
 
         assertEquals ( DeliveryStatus.DRAFT , delivery.getStatus () );
-        assertNull ( delivery.getPlaceadAt () );
+        assertNull ( delivery.getPlacedAt () );
     }
 
     private Delivery.PreparationDetails createValidationDetails() {
