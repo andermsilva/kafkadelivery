@@ -1,6 +1,6 @@
 package com.algaworks.algadelivery.delivery.traking.domain.model;
 
-import com.algaworks.algadelivery.delivery.traking.domain.model.exception.DomainException;
+import com.algaworks.algadelivery.delivery.traking.domain.exception.DomainException;
 import jakarta.persistence.AttributeOverride;
 import jakarta.persistence.AttributeOverrides;
 import jakarta.persistence.CascadeType;

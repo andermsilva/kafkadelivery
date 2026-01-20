@@ -1,4 +1,4 @@
-package com.algaworks.algadelivery.delivery.traking.domain.model.exception;
+package com.algaworks.algadelivery.delivery.traking.domain.exception;
 
 public class DomainException extends RuntimeException{
 

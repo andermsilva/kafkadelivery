@@ -2,6 +2,7 @@ package com.algaworks.algadelivery.delivery.traking.domain.model.repository;
 
 import com.algaworks.algadelivery.delivery.traking.domain.model.ContactPoint;
 import com.algaworks.algadelivery.delivery.traking.domain.model.Delivery;
+import com.algaworks.algadelivery.delivery.traking.domain.repository.DeliveryRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
